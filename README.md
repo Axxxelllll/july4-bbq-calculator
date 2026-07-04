@@ -1,0 +1,1 @@
+# July 4th BBQ Calorie Calculator\n\nFree tool to calculate your cookout calories.\n\n**[Use the Full Calculator](https://thedishbloom.com/calculator)**\n\nCovers hot dogs, burgers, ribs, beer, cocktails, desserts and more.\n\nBuilt by [DishBloom](https://thedishbloom.com) - 9,500+ recipes with full nutrition data.

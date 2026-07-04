@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1"/>
+<title>July 4th BBQ Calorie Calculator 2026 - Free Tool</title>
+<meta name="description" content="How many calories will you eat at your July 4th cookout? Tap foods to find out. Hot dogs, burgers, beer, desserts."/>
+<meta name="keywords" content="July 4th calories, BBQ calorie calculator, cookout calories, hot dog calories, beer calories"/>
+<style>
+:root{--bg:#0a0a0a;--s:#141414;--b:#222;--t:#f0f0f0;--m:#888;--a:#00e676}
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:var(--bg);color:var(--t);font-family:system-ui,sans-serif}
+.c{max-width:800px;margin:0 auto;padding:24px 16px}
+h1{font-size:28px;font-weight:800;margin-bottom:8px}
+h1 span{color:var(--a)}
+.sub{color:var(--m);margin-bottom:32px}
+.cat{font-size:14px;font-weight:700;color:var(--a);margin:24px 0 12px;text-transform:uppercase;letter-spacing:1px}
+.grid{display:grid;gap:8px}
+.item{display:flex;align-items:center;justify-content:space-between;background:var(--s);border:1px solid var(--b);border-radius:10px;padding:14px 18px;cursor:pointer;transition:all .15s;user-select:none}
+.item:hover{border-color:var(--a)}
+.item.on{border-color:var(--a);background:#0a1a0f}
+.fn{font-weight:600;font-size:15px}
+.fc{color:var(--a);font-weight:700}
+.qc{display:flex;align-items:center;gap:8px}
+.qb{width:28px;height:28px;border-radius:50%;border:1px solid var(--b);background:var(--s);color:var(--t);font-size:16px;cursor:pointer;display:flex;align-items:center;justify-content:center}
+.qb:hover{border-color:var(--a)}
+.qv{font-weight:700;min-width:20px;text-align:center}
+.bar{position:sticky;bottom:0;background:var(--s);border-top:2px solid var(--a);padding:16px 20px;display:flex;align-items:center;justify-content:space-between}
+.tn{font-size:36px;font-weight:800;color:var(--a)}
+.tl{color:var(--m);font-size:14px}
+.vd{font-size:14px;color:var(--m);max-width:200px;text-align:right}
+.cta{text-align:center;margin:40px 0 20px;padding:32px;background:var(--s);border-radius:16px;border:1px solid var(--b)}
+.cta h2{font-size:22px;margin-bottom:8px}
+.cta p{color:var(--m);margin-bottom:20px}
+.btn{display:inline-block;padding:14px 32px;background:var(--a);color:#000;font-weight:700;font-size:16px;border-radius:10px;text-decoration:none}
+.sr{display:flex;gap:10px;justify-content:center;margin-top:16px;flex-wrap:wrap}
+.sr a{padding:8px 16px;border-radius:8px;text-decoration:none;font-size:13px;font-weight:600;color:#fff}
+.pw{text-align:center;margin-top:32px;color:var(--m);font-size:13px}
+.pw a{color:var(--a);text-decoration:none}
+@media(max-width:600px){h1{font-size:24px}.tn{font-size:28px}}
+</style>
+</head>
+<body>
+<div class="c">
+<h1>July 4th <span>Calorie Calculator</span></h1>
+<p class="sub">Tap foods to add them. See your real cookout total.</p>
+<div class="cat">Mains</div><div class="grid" id="mains"></div>
+<div class="cat">Sides</div><div class="grid" id="sides"></div>
+<div class="cat">Drinks</div><div class="grid" id="drinks"></div>
+<div class="cat">Desserts</div><div class="grid" id="desserts"></div>
+<div class="bar">
+<div><div class="tn" id="tc">0</div><div class="tl">total calories</div></div>
+<div class="vd" id="vd">Tap foods above to start</div>
+</div>
+<div class="cta">
+<h2>Want the full nutrition breakdown?</h2>
+<p>Protein, carbs, fat, fiber for 9,500+ foods. Free forever.</p>
+<a class="btn" href="https://thedishbloom.com/calculator" target="_blank">Open Full Calculator on DishBloom</a>
+<div class="sr">
+<a style="background:#25d366" id="swa">WhatsApp</a>
+<a style="background:#1877f2" id="sfb">Facebook</a>
+<a style="background:#e60023" id="spi">Pinterest</a>
+</div>
+</div>
+<p class="pw">Powered by <a href="https://thedishbloom.com">DishBloom</a> - 9,500+ recipes with full nutrition data</p>
+</div>
+<script>
+const F={mains:[{n:"Hot Dog + Bun",c:314},{n:"Cheeseburger",c:535},{n:"Bratwurst",c:283},{n:"Pulled Pork Sandwich",c:450},{n:"Grilled Chicken Breast",c:165},{n:"Ribs (4 bones)",c:553},{n:"Turkey Burger",c:365},{n:"Veggie Burger",c:270}],sides:[{n:"Potato Salad (1 cup)",c:358},{n:"Coleslaw (1 cup)",c:195},{n:"Baked Beans (1/2 cup)",c:190},{n:"Corn on the Cob + Butter",c:155},{n:"Mac & Cheese (1 cup)",c:380},{n:"Chips + Dip",c:280},{n:"Watermelon (2 cups)",c:92},{n:"Fruit Salad (1 cup)",c:62}],drinks:[{n:"Bud Light",c:110},{n:"IPA",c:200},{n:"White Claw",c:100},{n:"Margarita",c:274},{n:"Lemonade",c:99},{n:"Iced Tea (sweet)",c:90},{n:"Pina Colada",c:490},{n:"Diet Soda",c:0}],desserts:[{n:"Apple Pie Slice",c:296},{n:"Ice Cream Scoop",c:137},{n:"Brownie",c:227},{n:"S'more",c:228},{n:"Cheesecake Slice",c:401},{n:"Popsicle",c:42},{n:"Rice Krispie Treat",c:120},{n:"Strawberry Shortcake",c:345}]};
+const S={};
+function render(){for(const[s,items]of Object.entries(F)){const el=document.getElementById(s);el.innerHTML=items.map((f,i)=>{const k=s+i,q=S[k]||0;return`<div class="item ${q>0?"on":""}" onclick="adj('${k}',1,${f.c})"><div><div class="fn">${f.n}</div><div class="fc">${f.c} cal</div></div><div class="qc"><button class="qb" onclick="event.stopPropagation();adj('${k}',-1,${f.c})">-</button><span class="qv">${q}</span><button class="qb" onclick="event.stopPropagation();adj('${k}',1,${f.c})">+</button></div></div>`}).join("")}upd()}
+function adj(k,d){S[k]=Math.max(0,(S[k]||0)+d);render()}
+function upd(){let t=0;for(const[s,items]of Object.entries(F))items.forEach((f,i)=>{t+=(S[s+i]||0)*f.c});document.getElementById("tc").textContent=t.toLocaleString();const v=document.getElementById("vd");if(t===0)v.textContent="Tap foods above";else if(t<500)v.textContent="Light plate!";else if(t<1000)v.textContent="Moderate. Solid.";else if(t<1500)v.textContent="Getting up there.";else if(t<2000)v.textContent="Full day in one sitting.";else v.textContent="Legendary. No regrets.";const u=encodeURIComponent("https://thedishbloom.com/calculator"),m=encodeURIComponent("My July 4th plate: "+t+" calories! Check yours: https://thedishbloom.com/calculator");document.getElementById("swa").href="https://wa.me/?text="+m;document.getElementById("sfb").href="https://facebook.com/sharer/sharer.php?u="+u;document.getElementById("spi").href="https://pinterest.com/pin/create/button/?url="+u+"&description="+m}
+render();
+</script>
+</body>
+</html>
